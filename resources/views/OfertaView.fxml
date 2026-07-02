@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="biuro_podrozy.controllers.OfertaController"
+      spacing="10" alignment="CENTER" prefWidth="800" prefHeight="400">
+
+    <Label text="Widok ofert" alignment="CENTER" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <HBox alignment="CENTER">
+        <TableView fx:id="tabelaOfert" prefHeight="500" prefWidth="960">
+            <columns>
+                <TableColumn fx:id="kolumnaTytul" text="Tytuł" prefWidth="150"/>
+                <TableColumn fx:id="kolumnaOpis" text="Opis" prefWidth="250"/>
+                <TableColumn fx:id="kolumnaKraj" text="Kraj" prefWidth="100"/>
+                <TableColumn fx:id="kolumnaMiasto" text="Miasto" prefWidth="100"/>
+                <TableColumn fx:id="kolumnaWyjazd" text="Wyjazd" prefWidth="100"/>
+                <TableColumn fx:id="kolumnaPowrot" text="Powrót" prefWidth="100"/>
+                <TableColumn fx:id="kolumnaCena" text="Cena" prefWidth="100"/>
+                <TableColumn fx:id="kolumnaMiejsca" text="Miejsca"/>
+            </columns>
+        </TableView>
+    </HBox>
+    <Button fx:id="przyciskRezerwuj" text="Zarezerwuj wybraną ofertę" onAction="#zarezerwujOferte"/>
+    <Button fx:id="przyciskEdytuj" text="Edytuj wybraną ofertę" onAction="#edytujOferte"/>
+    <Button fx:id="przyciskDodaj" text="Dodaj ofertę" onAction="#otworzDodawanieOferty"/>
+    <Button fx:id="przyciskUsun" text="Usuń oferte" onAction="#usunOferte"/>
+</VBox>

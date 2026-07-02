@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" xmlns="http://javafx.com/javafx/8"
+      fx:controller="biuro_podrozy.controllers.DodajOferteController"
+      spacing="10">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Dodaj nową ofertę" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+
+    <TextField fx:id="tytulField" promptText="Tytuł"/>
+    <TextField fx:id="opisField" promptText="Opis"/>
+    <TextField fx:id="krajField" promptText="Kraj"/>
+    <TextField fx:id="miastoField" promptText="Miasto"/>
+    <TextField fx:id="cenaField" promptText="Cena"/>
+    <TextField fx:id="miejscaField" promptText="Liczba miejsc"/>
+    <DatePicker fx:id="wyjazdPicker" promptText="Data wyjazdu"/>
+    <DatePicker fx:id="powrotPicker" promptText="Data powrotu"/>
+    <CheckBox fx:id="aktywnaCheck" text="Aktywna oferta" selected="true"/>
+
+    <Button text="Dodaj" onAction="#dodajOferte"/>
+</VBox>

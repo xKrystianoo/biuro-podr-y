@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="biuro_podrozy.controllers.PotwierdzPodrozujaceController"
+      alignment="CENTER" spacing="10">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label fx:id="tytulLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="imieField" promptText="Imię"/>
+    <TextField fx:id="nazwiskoField" promptText="Nazwisko"/>
+    <TextField fx:id="emailField" promptText="Email"/>
+    <TextField fx:id="telefonField" promptText="Numer telefonu"/>
+    <TextField fx:id="wiekField" promptText="Wiek"/>
+
+    <Button fx:id="dalejButton" text="Dalej" onAction="#handleDalej"/>
+    <Button fx:id="potwierdzButton" text="Potwierdź" onAction="#handlePotwierdz" visible="false"/>
+</VBox>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.GridPane?>
+
+<?import javafx.geometry.Insets?>
+<GridPane xmlns:fx="http://javafx.com/fxml"
+          fx:controller="biuro_podrozy.controllers.EdytujOferteController"
+          hgap="10" vgap="10">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="idField" GridPane.rowIndex="0" GridPane.columnIndex="1" editable="false"/>
+
+    <Label text="Tytuł:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="tytulField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Label text="Opis:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <TextField fx:id="opisField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <Label text="Kraj:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <TextField fx:id="krajField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+    <Label text="Miasto:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+    <TextField fx:id="miastoField" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+    <Label text="Data wyjazdu:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+    <DatePicker fx:id="wyjazdPicker" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+    <Label text="Data powrotu:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+    <DatePicker fx:id="powrotPicker" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+    <Label text="Cena:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+    <TextField fx:id="cenaField" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+
+    <Label text="Liczba miejsc:" GridPane.rowIndex="8" GridPane.columnIndex="0"/>
+    <TextField fx:id="miejscaField" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+
+    <Label text="Aktywna:" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+    <CheckBox fx:id="aktywnaCheck" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+
+    <Button text="Zapisz" onAction="#zapiszZmiany" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+</GridPane>

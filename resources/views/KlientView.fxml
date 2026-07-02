@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="biuro_podrozy.controllers.KlientController"
+      spacing="10" alignment="CENTER" prefWidth="800" prefHeight="400">
+
+    <Label text="Lista Klientów" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Filtruj klientów:"/>
+        <TextField fx:id="emailFilterField" prefWidth="200"/>
+        <Button text="Szukaj" onAction="#handleEmailFilter"/>
+        <Button text="Wyczyść" onAction="#handleClearFilter"/>
+    </HBox>
+
+    <HBox alignment="CENTER">
+        <TableView fx:id="klientTable" prefHeight="500" prefWidth="550">
+            <columns>
+                <TableColumn fx:id="idColumn" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="imieColumn" text="Imię" prefWidth="100"/>
+                <TableColumn fx:id="nazwiskoColumn" text="Nazwisko" prefWidth="100"/>
+                <TableColumn fx:id="emailColumn" text="Email" prefWidth="200"/>
+                <TableColumn fx:id="telefonColumn" text="Telefon" prefWidth="100"/>
+            </columns>
+        </TableView>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Edytuj klienta" onAction="#edytujKlienta"/>
+        <Button text="Usuń klienta" onAction="#usunKlienta"/>
+    </HBox>
+</VBox>

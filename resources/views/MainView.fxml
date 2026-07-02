@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="biuro_podrozy.controllers.MainViewController"
+            prefWidth="600" prefHeight="400">
+    <top>
+        <Label text="System Biura Podróży"
+               style="-fx-font-size: 24px; -fx-font-weight: bold;"
+               BorderPane.alignment="CENTER" />
+    </top>
+
+    <left>
+        <VBox spacing="15" alignment="TOP_LEFT">
+            <padding>
+                <Insets top="30" left="20" />
+            </padding>
+            <Button fx:id="klienciButton" text="Klienci" prefWidth="120" onAction="#handleKlienci"/>
+            <Button fx:id="rezerwacjeButton" text="Rezerwacje" prefWidth="120" onAction="#handleRezerwacje"/>
+            <Button fx:id="ofertyButton" text="Oferty" prefWidth="120" onAction="#handleOferty"/>
+            <Button fx:id="mojeRezerwacjeButton" text="Moje rezerwacje" prefWidth="120" onAction="#handleMojeRezerwacje" />
+            <Separator />
+            <Button text="Wyloguj" prefWidth="120" onAction="#handleLogout"/>
+            <Button text="Zakończ" prefWidth="120" onAction="#handleExit"/>
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="contentArea" />
+    </center>
+</BorderPane>

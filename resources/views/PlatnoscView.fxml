@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="biuro_podrozy.controllers.PlatnoscController"
+      spacing="15" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Płatność" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="kwotaLabel" text="Kwota: "/>
+
+    <TextField fx:id="kartaField" promptText="Numer karty (16 cyfr)" maxWidth="200"/>
+    <TextField fx:id="cvvField" promptText="CVV (3 cyfry)" maxWidth="100"/>
+    <TextField fx:id="dataField" promptText="MM/RR" maxWidth="100"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Zapłać" onAction="#handleZaplac"/>
+        <Button text="Anuluj" onAction="#handleAnuluj"/>
+    </HBox>
+
+    <Label fx:id="komunikatLabel" textFill="red"/>
+</VBox>

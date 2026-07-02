@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<GridPane xmlns:fx="http://javafx.com/fxml"
+          fx:controller="biuro_podrozy.controllers.LoginController"
+          hgap="10" vgap="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Email:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="emailField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label text="Hasło:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <PasswordField fx:id="passwordField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Button text="Zaloguj" onAction="#handleLogin" GridPane.rowIndex="2" GridPane.columnIndex="1" GridPane.halignment="RIGHT"/>
+    <Button text="Rejestracja" onAction="#handleRegister" GridPane.rowIndex="3" GridPane.columnIndex="1" GridPane.halignment="RIGHT"/>
+
+    <Label fx:id="errorLabel" textFill="red" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+</GridPane>

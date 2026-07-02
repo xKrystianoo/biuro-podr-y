@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="biuro_podrozy.controllers.RezerwacjaController"
+      spacing="10" alignment="CENTER" prefWidth="800" prefHeight="400">
+
+    <Label text="Lista Rezerwacji" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <HBox alignment="CENTER">
+        <TableView fx:id="rezerwacjaTable" prefHeight="500" prefWidth="985">
+            <columns>
+                <TableColumn fx:id="idColumn" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="tytulOfertyColumn" text="Tytuł oferty" prefWidth="150"/>
+                <TableColumn fx:id="dataColumn" text="Data" prefWidth="100"/>
+                <TableColumn fx:id="statusColumn" text="Status" prefWidth="100"/>
+                <TableColumn fx:id="liczbaColumn" text="Liczba osób" prefWidth="100"/>
+                <TableColumn fx:id="imieColumn" text="Imię" prefWidth="100"/>
+                <TableColumn fx:id="nazwiskoColumn" text="Nazwisko" prefWidth="100"/>
+                <TableColumn fx:id="telefonColumn" text="Telefon" prefWidth="120"/>
+                <TableColumn fx:id="numerColumn" text="Numer rezerwacji" prefWidth="180"/>
+            </columns>
+        </TableView>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Dodaj rezerwację" onAction="#dodajRezerwacje"/>
+        <Button text="Edytuj rezerwację" onAction="#edytujRezerwacje"/>
+        <Button text="Usuń rezerwację" onAction="#usunRezerwacje"/>
+    </HBox>
+
+</VBox>
